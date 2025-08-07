@@ -143,9 +143,9 @@ class AddProfileView extends GetResponsiveView<AddProfileController> {
                                               ?.validate() ??
                                           false);
 
-                                  if (isPersonalValid && isBusinessValid) {
-                                    Get.toNamed(AppPaths.homePage);
-                                  }
+                                  // if (isPersonalValid && isBusinessValid) {
+                                  Get.toNamed(AppPaths.homePage);
+                                  // }
                                 },
                                 child: Ink(
                                   decoration: BoxDecoration(
